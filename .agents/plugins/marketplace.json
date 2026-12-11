@@ -1,0 +1,20 @@
+{
+  "name": "segel",
+  "interface": {
+    "displayName": "Segel"
+  },
+  "plugins": [
+    {
+      "name": "segel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/segel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    }
+  ]
+}

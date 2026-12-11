@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "segel",
+  "version": "1.0.0",
+  "description": "Segel (سجل) is a professional ledger for individuals and small businesses: what customers owe you and what you owe them. Ask about balances, statements, reports and due payments, export printable reports, and record entries after approving each change.",
+  "author": {
+    "name": "Segel",
+    "url": "https://segel-mcp.numo-express.com"
+  },
+  "homepage": "https://segel-mcp.numo-express.com",
+  "license": "Proprietary",
+  "keywords": [
+    "ledger",
+    "accounting",
+    "bookkeeping",
+    "debts",
+    "customers",
+    "statement",
+    "reports",
+    "arabic",
+    "yemen",
+    "small business"
+  ],
+  "repository": "https://github.com/MohdFahd/segel-plugins",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Segel",
+        "shortDescription": "Customer ledger & reports",
+        "longDescription": "Segel (سجل) keeps a simple ledger of what your customers owe you and what you owe them, in several currencies and in assets such as gold, synced from the Segel mobile app.\n\nWith Segel connected, you can:\n• See who owes you and whom you owe, per currency, without ever mixing currencies.\n• Get a customer's statement (كشف حساب) with opening balance, running balance and closing balance for any period.\n• Run the app's reports: detailed movements, cash box, deferred entries and balances per account, filtered by section, customer and period.\n• Export any report as a printable Arabic page you can save as a PDF.\n• Compare months or weeks: credit, debit, net and expenses over time.\n• List payments that are overdue or due soon.\n• Add or edit customers, entries and expenses, set payment reminders, archive customers and record buy/sell entries for assets. Every change is shown to you first and happens only after you approve it; the Segel app then applies it on your phone.\n\nSegel is bookkeeping only: it never moves money, connects to banks or places trades. Answers are in your language, usually Arabic.\n\nTo use it, install Segel on Android, sign in with Google, and turn on the AI assistant connection in your profile.",
+        "developerName": "Segel",
+        "category": "Finance",
+        "capabilities": [],
+        "websiteURL": "https://segel-mcp.numo-express.com/",
+        "supportURL": "https://segel-mcp.numo-express.com/support",
+        "privacyPolicyURL": "https://segel-mcp.numo-express.com/privacy",
+        "termsOfServiceURL": "https://segel-mcp.numo-express.com/terms",
+        "defaultPrompt": [
+          "Who owes me the most right now?",
+          "صدّر لي كشف الحركات لهذا الشهر PDF",
+          "Which payments are due in the next two weeks?"
+        ],
+        "brandColor": "#2563EB",
+        "brandColorDark": "#60A5FA",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
